@@ -76,19 +76,15 @@ El proyecto está escrito en Markdown y es mantenido en Obsidian, lo que permite
 
 ```text
 .
-├── README.md
-├── docs/
-│   ├── IWCTL.md
-│   ├── RiceInstall.md
-│   ├── Terminal-Configuration.md
-│   ├── Polybar.md
-│   ├── Root-Configuration.md
-│   └── Package-Management.md
-├── assets/
-│   ├── screenshots/
-│   └── diagrams/
-└── exports/
-    └── Manual_Profesional_Arch_Linux.pdf
+├── Assets
+│   └── screenshots
+│       ├── Captura 1.png
+│       ├── Captura 2.png
+│       ├── Captura 3.png
+│       └── Captura 4.png
+├── Guía Profesional de Instalación y Personalización de Arch Linux con RiceInstall.pdf
+├── Guía_Profesional_arch
+└── README.md
 
 Special thanks to the Arch Linux community, the developers of RiceInstaller, the maintainers of the open-source tools that make this environment possible and Obsidian, the tool that i use in this process to make the PDF
 
